@@ -22,7 +22,7 @@ public void loadGoals()
     string[] lines = File.ReadAllLines(fileName);//so it can actually print it out 
     if (!File.Exists(fileName))
 {
-    Console.WriteLine("File not found.");
+    Console.WriteLine("File not found");
     return;
 }
 
